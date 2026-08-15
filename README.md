@@ -1,2 +1,2 @@
 # data-analyst-project
-i have created this project in jupitor
+A data Analyst project focussed on data cleaning exploratory analysis visualisation and extracting meaningful insights using python and jupitor notebook
